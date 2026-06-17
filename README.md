@@ -1,0 +1,1 @@
+# girilen-metinin-bas-harfine-nokta-koyma
